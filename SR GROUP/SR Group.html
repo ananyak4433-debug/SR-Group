@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SR GROUP</title>
+    <style>
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #f5f5f5;
+            padding: 10px, 20px;
+            text-align: center;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 80px;
+            /* position: sticky; */
+            /* top: 0; */
+            /* z-index: 1000; */
+        }
+
+        .logo {
+            margin-bottom: 80px;
+            height: 50px;
+            width: auto;
+            margin-top: -12px;
+        }
+
+        .div1 {
+            display: flex;
+            justify-content: space-evenly;
+            margin-left: 10px;
+            font-size: 16px;
+            margin-bottom: 50px;
+            align-items: center;
+
+        }
+
+        .ul1 {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 25px;
+            color: rgb(3, 3, 3);
+            font-style: normal;
+            margin: 0 15px;
+
+        }
+
+        .headings {
+            font-size: 40px;
+            font-weight: bold;
+            color: #0b5394;
+            text-align: center;
+        }
+
+        .h1 {
+            align-items: center;
+            color: whitesmoke;
+            font-size: 45px;
+            font-style: oblique;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        .h4 {
+            font-size: 20px;
+            font-weight: 900;
+            color: rgb(253, 251, 246);
+            font-style: oblique;
+        }
+
+        .div2 {
+            margin-top: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            /* background-color: rgba(127, 166, 181, 0.5); */
+            width: fit-content;
+            padding: 50px;
+            margin: auto;
+            text-align: center;
+
+
+        }
+
+        .aboutus {
+            /* background-color:#1e07a3; */
+            height: 70vh;
+            width: 100%;
+            display: block;
+            padding-top: 10px;
+            padding: 30px;
+        }
+
+        .div4 {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .p1 {
+            font-size: 22px;
+            color: rgb(16, 15, 15);
+            margin-bottom: 150px;
+            text-align: center;
+        }
+
+        .div5 {
+            display: flex;
+            font-size: 18px;
+        }
+
+        .service {
+            border: 4px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px;
+            margin: 8px, 0;
+            transition: 1s;
+            font-size: 18px;
+            width: 120%;
+        }
+
+        .service:hover {
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+        }
+
+        .h2 {
+            color: #0b5394;
+            text-transform: uppercase;
+            font-size: 40px;
+            text-align: center;
+        }
+
+        .div6 {
+            display: flex;
+            justify-content: space-evenly;
+            width: 100%;
+            /* gap: 30px; */
+
+        }
+
+        .div7 {
+            width: 43%;
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+            color: rgb(253, 247, 247);
+            text-align: center;
+            text-shadow: 2px 20x 4px #000;
+            transition: 2s;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+        }
+
+        .div7:hover {
+            transform: scale(1.03);
+        }
+
+        .p2 {
+            color: rgb(255, 253, 253);
+            font-size: 16px;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .div8 {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px;
+            flex-wrap: wrap;
+            background-color: whitesmoke;
+        }
+
+        .footer {
+            background-color: #00264d;
+            padding: 30px;
+        }
+
+        .footer1 {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .hh3 {
+            color: white;
+            font-size: 25px;
+            font-weight: bolder;
+        }
+
+        .hh6 {
+            color: white;
+            font-weight: 100;
+            font-size: 18px;
+        }
+
+        .testi1 {
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .testi2 {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .Profile {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            /* margin-bottom: 15px;  */
+            margin-left: 90px;
+        }
+
+        .hh7 {
+            font-weight: normal;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        .hh4 {
+            font-weight: 100;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .hh2 {
+            color: #6c0000;
+            text-align: center;
+            font-size: 22px;
+        }
+
+        .pp1 {
+            color: black;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 35px;
+        }
+
+        .icon {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 60px;
+        }
+
+        .icon2 {
+            padding: 40px;
+            flex-wrap: wrap;
+            background-color: #605f5fad;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.415);
+            transition: 4s;
+        }
+
+        .icon2:hover {
+            transform: scale(1.05);
+        }
+
+        .icon2 p {
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .icon2 h2 {
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .box {
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            background-color: #f9f9f9;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.277);
+        }
+
+        .box:hover {
+            transform: translateX(-5px);
+        }
+
+        .box img {
+            width: 100px;
+            height: 100px;
+            /* margin-bottom: 10px; */
+        }
+
+        .div1 a {
+            text-decoration: none;
+            color: #090909;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\sr group logo.png" alt="logo" width="100">
+        </div>
+
+        <div class="div1">
+            <ul class="ul1">
+                <a href="#div2">
+                    <li>HOME</li>
+                </a>
+                <a href="#aboutus">
+                    <li>ABOUT US</li>
+                </a>
+                <a href="#sersection">
+                    <li>OUR SERVICES</li>
+                </a>
+                <!-- <li>OUR COMPANIES</li> -->
+                <a href="#div8">
+                    <li>CONTACT US </li>
+                </a>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Main part -->
+    <div style="background-image: url(./sr\ bgg.jpg);
+        height: 100vh;background-repeat: no-repeat; background-size: cover;background-position: center;">
+
+
+        <div class="div2" id="div2">
+            <h1 class="h1">
+                SR MARINE SERVICES
+            </h1>
+            <h4 class="h4">
+                LEADING RECOGNIZED INSPECTION AND SURVEY COMPANY IN INDIA
+            </h4>
+        </div>
+    </div> <br><br>
+
+
+    <!-- About us -->
+    <div class="aboutus" id="aboutus">
+        <h1 class="headings"> <u>ABOUT US</u></h1>
+        <div class="div4">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\about uss.jpg" width="40%" height="40%">
+            <div>
+                <h1 style="font-size: 36px;color: white;">
+                    Global Solutions for the <br> Shipping World
+                </h1>
+                <p class="p1">
+                    SR Marine services is one of the leading recognized Inspection & Survey Companies in India,
+                    established in 2020 at Kandla, Mundra, Tuna and Hazira.
+                    The company was founded by the <br>Mr Rajesh Koda, who is in association with this field since 2020.
+                    Our recognition experiance and expert in this field is now in its 18 years.
+                    <br><br><br>
+
+                    SRMS is led by qualified surveyors, having experiance in the field of comprehensive range of
+                    survelliance
+                    and supervisory services in the line of Marine Cargo and containers with an excellent, dedication,
+                    well experianced and competent staff to handle challenging job to the satisficaton of valued
+                    clients.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Services Box -->
+    <!-- <div class="container" id="container">
+        <h1 class= headings><u>OUR SERVICES</u></h1>
+
+        <div class="service">
+            <span><h4>SR MARINE SERVICES</h4></span>
+            <img src="C:\Users\Acer\Desktop\Ananya\ms logo.avif"
+             width="100px" height="100px">
+        </div>
+        <div class="service">
+            <span><h4>SR LOGISTICS SERVICES</h4></span>
+            <img src="C:\Users\Acer\Desktop\Ananya\logistic icon.jpg"
+            width="100px" height="100px">
+        </div>
+        <div class="service">
+            <span><h4>SR ELECTRICAL SERVICES</h4></span>
+            <img src="C:\Users\Acer\Desktop\Ananya\electronic icon.webp"
+            width="100px" height="100px">
+        </div>
+        <div class="service">
+            <span><h4>SR ENGINEERING</h4></span>
+            <img src="C:\Users\Acer\Desktop\Ananya\engineer-icon.jpg"
+            width="100px" height="100px">
+        </div>
+    </div> -->
+    <br><br><br><br>
+
+
+    <!-- sercice card -->
+    <h1 class="headings" id="sersection"><u>OUR SERVICES</u></h1>
+    <br>
+    <div class="sersection">
+        <div class="icon">
+            <div class="icon2">
+                <h2> Our Services</h2>
+                <p class="pp1">We provide complete marine services including vessel maintainence, reapair and
+                    inspection.
+                    <br> We ensure smooth operations at sea by providing skilled technical support,
+                    electical and mechanical services and safety compliance.<br>
+                    With a commitment to quality and timely delivery, we help keep our marine operations efficient and
+                    reliable.
+                </p>
+            </div>
+
+
+            <div class="grid">
+                <div class="box">
+                    <img src="C:\Users\Acer\Desktop\SR GROUP\sr log-removebg.png" width="100px" height="100px">
+                    <h3>SR MARINE SERVICES</h3>
+                    <P>Offers marine and cargo handling services.</P>
+                    <p>Manages import and export cargo</p>
+                    <p>Handles insurance claim</p>
+                </div>
+
+                <div class="box">
+                    <img src="C:\Users\Acer\Desktop\SR GROUP\logistic_icon-removebg.png" height="100px" width="100px">
+                    <h3>SR LOGISTIC SERVICES</h3>
+                    <p>Customized ODC lashing</p>
+                    <p>Equipment services as per customer choice</p>
+                    <p>Provides logical solutions</p>
+                </div>
+
+                <div class="box">
+                    <img src="C:\Users\Acer\Desktop\SR GROUP\electronic_icon-removebg.png" width="100px" height="100px">
+                    <h3>SR ELECTRICAL SERVICES</h3>
+                    <p>Offers fault findings</p>
+                    <p>Ensure safety measures</p>
+                    <p>Provide 24*7 emergency repair</p>
+                </div>
+                <div class="box">
+                    <img src="C:\Users\Acer\Desktop\SR GROUP\engineer-icon-removebg.png" width="100px" height="100px">
+                    <h3>SR ENGINERING SERVICES</h3>
+                    <P>Maintainence of marine engines</P>
+                    <p>Installation of new equipments</p>
+                    <p>Fuel and Lubrications system management</p>
+                </div>
+            </div>
+        </div>
+    </div><br><br><br><br>
+
+
+    <!-- Services with images -->
+    <div class="div6">
+        <div class="div7" style="background-image:linear-gradient(rgba(0,0,0,0.5)), url(./sr\ marine.jpg);">
+            <h2 style="font-size: 28px;">SR MARINE SERVICES</h2>
+            <p class="p2"> Offers marine and cargo handling services such as surveys, inspections and
+                stuffing/destuffing supervision.</p>
+            <p class="p2">Manages import/export cargo, container condition,ware house and yard operations (24*7).</p>
+            <p class="p2">Provide special services like ODC cargo lashing, vessel draft services, cargo tallying
+                and delivery supervision.</p>
+            <p class="p2">Handles insurance claims, container damage assessment and liason with port, custom and concor
+                authorities.</p>
+            <p class="p2">Ensurance smooth logistics through expert loading/unloading supervision aand comprehensive
+                cargo management.</p>
+
+
+        </div>
+
+        <div class="div7" style="background-image:linear-gradient(rgba(0,0,0,0.5)), url(./sr\ logistics.png);">
+            <h2 style="font-size: 28px;">SR LOGISTICS SERVICES</h2>
+            <p class="p2">SR Logistic Services, operating since 2019 and established in 2020.</p>
+            <p class="p2">Offers container lashing, cleaning and repiar as per IICL standards.</p>
+            <p class="p2">Services include logistic solutions, local transport, labor supply and project cargo
+                handlings.</p>
+            <p class="p2">Manages empty container yards,offer dry container repair, leashing and yard marking.</p>
+            <p class="p2">Customized ODC cargo lashing and equipment services are provided as per customer requirement.
+            </p>
+
+        </div>
+    </div>
+    <br><br><br>
+
+    <div class="div6">
+        <div class="div7"
+            style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(./sr\ electrical.webp);">
+            <h2 style="font-size: 28px;">SR ELECTRICAL SERVICES</h2>
+            <p class="p2"> SR Electrical is a family owned business serving the Kutch area with expert electrical
+                services.</p>
+            <p class="p2">services include lighting, TV/data cabling, intercom system, and AC instalations.</p>
+            <p class="p2">Offers fault finding, safety switches, surge protections and general power maintenance. </p>
+            <p class="p2">Also provide renovations, 24*7 emergency reapir and complete services and maintenance
+                solutions.</p>
+            <p class="p2">The comapany provides both residential and commercial electical support</p>
+
+
+        </div>
+
+        <div class="div7"
+            style="background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(./sr\ engineering.jpg);">
+            <h2 style="font-size: 28px;">SR ENGINEERING SERVICES</h2>
+            <p class="p2">Maintainence and repair of marine engines and machinery.</p>
+            <p class="p2">Inspection and troubleshooting of mechanical and electrial systems.</p>
+            <p class="p2">Installation of new equipment and onboard systems.</p>
+            <p class="p2">Overseeing engine room operations and safety compliance.</p>
+            <p class="p2">Fuel and lubrication system management.</p>
+            <p class="p2">Ensuring compliance with marine standards and regulations.</p>
+            <p class="p2">Technical support for vessel operations and dry-docking.</p>
+            <p class="p2">Preparing maintainence report and documentations</p>
+
+        </div>
+    </div>
+    <br><br><br>
+
+
+
+    <!-- Testimonials -->
+    <h1 class="headings"><u>TESTIMONIALS</u></h1>
+    <div class="testi1">
+        <div class="testi2">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\person1.webp" alt="Avinash Khanna" class="Profile" width="80px"
+                height="80px">
+            <h6 class="hh7">❝Excellent service! The team was proffesional and quick in responsding to our mainatenance
+                request.
+                They handle the engine overhaul and electical repairs with great precision.
+                Highly recommended for anyone looking for reliable marine support.❞ </h6>
+            <h2 class="hh2">AVINASH KHANNA</h2>
+            <h4 class="hh4">Vessel Owner</h4>
+        </div>
+        <div class="testi2">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\person2.avif" alt="Bharath Kunal" class="Profile" height="80px"
+                width="80px">
+            <h6 class="hh7">❝The crew at the SR Marine were highly skilled and cooperative.Their navigation equipmentand
+                testing were
+                smooth. A very trustworthy company for the techinal services at sea.❞
+            </h6>
+            <h2 class="hh2">BHARATH KUNAL</h2>
+            <h4 class="hh4">Merchant Navy Officier</h4>
+        </div>
+        <div class="testi2">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\person3.jpg" alt="Pranav Shetty" class="Profile" width="80px"
+                height="80px">
+            <h6 class="hh7">❝One of the best marine service provider we've worked with. Timely deliveries, safety-first
+                approach
+                and a well organized team. Their logistic coordination is top-notch.❞
+            </h6>
+            <h2 class="hh2">PRANAV SHETTY</h2>
+            <h4 class="hh4">Port Operatinal Manager</h4>
+        </div>
+        <div class="testi2">
+            <img src="C:\Users\Acer\Desktop\SR GROUP\person4.jpg" alt="Anil George" class="Profile">
+            <h6 class="hh7">
+                ❝We've partned with this company for several dry dock projects. They are reliable, highly proffesional
+                and well equipped to handle large-scale marine repairs and maintenance.❞
+            </h6>
+            <h2 class="hh2">ANIL GEORGE</h2>
+            <h4 class="hh4">Shipyard Supervisor</h4>
+        </div>
+    </div>
+    <br><br><br>
+
+
+    <!-- Contact us -->
+    <div class="headings"><u>CONTACT US</u></h1>
+    </div><br>
+
+    <div class="div8" id="div8">
+        <div>
+            <h1>Our Office</h1>
+
+            <h6 style="font-size: 18px;font-weight: lighter;"> SR GROUP<br>Office No 2<br>Near Ashapura Shopping Mall
+                <br>K.A.S.E.Z Road <br>Kandla<br>Kutch<br>Gujarat-370201<br>INDIA<br><br>
+                Mobile: +91 7202843991<br>E-Mail: ops.kdl@srmarineservices.com
+            </h6>
+
+        </div>
+        <div style="width: 50%; height: 80px;">
+            <form style="display: flex;flex-direction: column;">
+                <input style="margin-bottom: 15px;padding: 10px;font-size:1em;" type="text" placeholder="Your Name*"
+                    required>
+                <input style="margin-bottom: 15px;padding: 10px;font-size:1em;" type="email" placeholder="Your Email*"
+                    required>
+                <input style="margin-bottom: 15px;padding: 10px;font-size:1em;" type="text"
+                    placeholder="Your Phone Number*" required>
+                <input style="margin-bottom: 15px;padding: 10px;font-size:1em;" type="text" placeholder="Subject">
+                <input style="margin-bottom: 15px;padding: 10px;font-size:1em;" placeholder="Your Message">
+                <button style="padding: 10px;background-color: #00264d;color: white;border: none;cursor: pointer;"
+                    type="submit">Send Message</button>
+            </form>
+        </div>
+    </div><br>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer1">
+
+            <div class="footer2">
+                <img style="margin-top: 80px;" src="C:\Users\Acer\Desktop\SR GROUP\sr logo bg.jpeg" alt="logo"
+                    width="100">
+            </div>
+
+            <div class="footer2">
+                <h3 class="hh3">Locations</h3>
+                <h6 class="hh6"> SR GROUP<br>Office No 2<br>Near Ashapura Shopping Mall
+                    <br>K.A.S.E.Z Road <br>Kandla<br>Kutch<br>Gujarat-370201<br>INDIA
+                </h6>
+            </div>
+            <br><br>
+
+            <div class="footer2">
+                <h3 class="hh3">Mobile</h3>
+                <h6 class="hh6"> +91 7202843991 <br> +91 9054181378 <br> +91 9687655439</h6>
+            </div>
+            <div>
+                <h3 class="hh3">E-Mail</h3>
+                <h6 class="hh6">ops.kdl@srmarineservices.com</h6>
+            </div>
+
+            <div class="footer2">
+                <h3 class="hh3">Services</h3>
+                <h6 class="hh6">SR Marine Services <br>SR Logistic Services<br> SR Electrical Services<br>
+                    SR Engineering Services</h6>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
